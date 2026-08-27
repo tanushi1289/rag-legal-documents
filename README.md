@@ -53,6 +53,13 @@ Python · LangChain · vector search / embeddings · pandas · Matplotlib · Sea
 
 Any API keys or model credentials must be supplied via environment variables — none are committed to this repository.
 
+## Viewing the notebook
+
+If GitHub's inline preview fails to load, use either of these — both render the fully executed notebook with all outputs:
+
+- [Open in nbviewer](https://nbviewer.org/github/tanushi1289/rag-legal-documents/blob/main/RAG_Assg_Legal_Documents_Starter.ipynb)
+- [Open in Google Colab](https://colab.research.google.com/github/tanushi1289/rag-legal-documents/blob/main/RAG_Assg_Legal_Documents_Starter.ipynb)
+
 ## Author
 
 Tanushi Tandon — upGrad RAG assignment
