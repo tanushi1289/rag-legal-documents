@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Secrets — never commit
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+service_account*.json
+secrets.*
+
+# Data & model artifacts (large / regenerable)
+*.parquet
+*.csv
+*.tsv
+*.db
+*.sqlite
+*.sqlite3
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.onnx
+*.h5
+
+# Vector stores & training output
+chroma_db/
+.chroma/
+faiss_index/
+tokenized_train/
+tokenized_valid/
+tokenized_test/
+intent_lora/
+intent_lora_best/
+artifacts/
+outputs.json
+mlruns/
+mlartifacts/
+.optuna/
+wandb/
+runs/
+checkpoints/
+data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
